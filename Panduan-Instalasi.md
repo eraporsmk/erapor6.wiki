@@ -1,0 +1,1 @@
+Panduan instalasi aplikasi e-Rapor SMK untuk pengguna linux.
