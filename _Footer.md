@@ -1,1 +1,1 @@
-Direktorat Sekolah Menengah Kejuruan
+Direktorat Sekolah Menengah Kejuruan - Direktorat Jenderal Pendidikan Vokasi - Kementerian Pendidikan Kebudayaan Riset dan Teknologi
