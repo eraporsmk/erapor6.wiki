@@ -2,7 +2,7 @@ Tata Cara Update Aplikasi e-Rapor SMK
 
 **1. Pengguna Windows**
 
-> **2. Manual**
+> **a. Manual**
 > > - Buka Command Prompt (CMD) Run as Administrator
 > > - Ketik `cd C:\eRaporSMK\dataweb` [enter]
 > > - Ketik `git stash` [enter]
