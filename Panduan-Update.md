@@ -1,4 +1,9 @@
 Tata Cara Update Aplikasi e-Rapor SMK
+1. Pengguna Windows
+a. Manual
+b. Menggunakan file .bat
+2. Pengguna Linux
+
 
 1. Pengguna Windows
 
