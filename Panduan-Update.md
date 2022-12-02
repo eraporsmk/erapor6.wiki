@@ -1,6 +1,7 @@
 Tata Cara Update Aplikasi e-Rapor SMK
 
 1. Pengguna Windows
+
 a. Manual
 - Buka Command Prompt (CMD) Run as Administrator
 - Ketik `cd C:\eRaporSMK\dataweb` [enter]
@@ -16,6 +17,7 @@ b. Menggunakan file .bat
 - Silahkan download file **updater e-Rapor SMK V6.0.1.bat** [disini](https://drive.google.com/file/d/1cBZWtlGqv_bgRFa3CJnVCXzpaGVlg1u1/view).
 - Buka file **updater e-Rapor SMK V6.0.1.bat** dengan cara klik kanan dan pilih Run as Administartor.
 - Tunggu sampai proses update versi aplikasi selesai.
+
 
 2. Pengguna Linux
 - Buka aplikasi SSH (contoh: PuTTY)
