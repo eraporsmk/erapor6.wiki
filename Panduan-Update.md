@@ -11,6 +11,7 @@ Tata Cara Update Aplikasi e-Rapor SMK
 
 2. Pengguna Linux
 - Buka aplikasi SSH (contoh: PuTTY)
+- Login ke SSH menggunakan username & password yang dimiliki
 - Masuk ke root direktori aplikasi e-Rapor SMK di install.(Contoh `cd /var/www/html/erapor` [enter])
 - Ketik `git stash` [enter]
 - Ketik `git pull origin main` [enter]. Tunggu sampai proses update file dari github selesai.
