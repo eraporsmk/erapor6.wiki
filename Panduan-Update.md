@@ -4,6 +4,7 @@ Tata Cara Update Aplikasi e-Rapor SMK
 - Buka Command Prompt (CMD) Run as Administrator
 - Ketik `cd C:\eRaporSMK\dataweb` [enter]
 - Ketik `git stash` [enter]
+- Ketik `git clean -df` [enter]
 - Ketik `git pull origin main` [enter]. Tunggu sampai proses update file dari github selesai
 - Ketik `composer update` [enter]
 - Ketik `php artisan erapor:update`. Tunggu sampai proses update versi aplikasi selesai.
