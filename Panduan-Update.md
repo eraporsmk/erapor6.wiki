@@ -1,6 +1,12 @@
 Tata Cara Update Aplikasi e-Rapor SMK
 
 **1. Pengguna Windows**
+- Pastikan juga sudah menginstall Aplikasi Composer
+Jika belum silahkan download & install dulu ==> https://getcomposer.org/download/
+
+- Pastikan juga sudah menginstall Aplikasi GIT
+Jika belum silahkan download & install dulu ==> https://git-scm.com/download/win
+
 
 > **a. Manual**
 > > - Buka Command Prompt (CMD) Run as Administrator
