@@ -1,6 +1,7 @@
 # Permasalahan yang sering ditanyakan
 1. [Cara menggunakan database versi 5.x di versi 6.x](#cara-menggunakan-database-versi-5.x-di-versi-6.x)
 2. [git pull gagal (part 1)](#git-pull-gagal-part-1)
+2. [git pull gagal (part 2)](#git-pull-gagal-part-2)
 
 ## Cara menggunakan database versi 5.x di versi 6.x
 * Matikan services eRaporSMKDB
@@ -22,5 +23,13 @@ Jika saat menjalankan perintah `git pull` tampil seperti gambar dibawah ini:
 ![git pull part 1](http://app.erapor-smk.net/images/git-pull-part-1.jpeg)
 
 Silahkan ketik ulang `git config --global --add safe.directory C:/eRaporSMK/dataweb` [enter]
+
+Kemudian ketik lagi `git pull` [enter]
+
+## git pull gagal (part 2)
+Jika saat menjalankan perintah `git pull` tampil seperti gambar dibawah ini:
+![git pull part 2](http://app.erapor-smk.net/images/git-pull-part-2.jpeg)
+
+Silahkan ketik `git stash` [enter]
 
 Kemudian ketik lagi `git pull` [enter]
