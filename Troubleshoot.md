@@ -9,7 +9,7 @@ Solusi Permasalahan
 
 ## Cara menggunakan database versi 5.x di versi 6.x
 * Matikan services eRaporSMKDB
-* copy folder eRaporSMKdi drive C, amankan di drive lain
+* copy folder eRaporSMK di drive C, amankan di drive lain
 * Uninstall e-Rapor SMK versi 5
 * Restart Komputer/Laptop
 * Install eRapor SMK versi 6
