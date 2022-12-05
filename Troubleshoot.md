@@ -4,6 +4,7 @@ Solusi Permasalahan
 2. [git pull gagal (part 1)](#git-pull-gagal-part-1)
 3. [git pull gagal (part 2)](#git-pull-gagal-part-2)
 4. [git pull gagal (part 3)](#git-pull-gagal-part-3)
+5. [git pull gagal (part 4)](#git-pull-gagal-part-4)
 
 ## Cara menggunakan database versi 5.x di versi 6.x
 * Matikan services eRaporSMKDB
@@ -43,3 +44,11 @@ Jika saat menjalankan perintah `git pull` tampil seperti gambar dibawah ini:
 Silahkan ketik `git clean -df` [enter]
 
 Kemudian ketik lagi `git pull` [enter]
+
+## git pull gagal (part 5)
+Jika saat menjalankan perintah `git pull` tampil seperti gambar dibawah ini:
+![git pull part 3](http://app.erapor-smk.net/images/git-pull-part-4.png)
+
+Silahkan download dulu aplikasi git melalui [disini](https://git-scm.com/download/win)
+
+Tutup CMD nya kemudian buka kembali dan ulangi dari awal
