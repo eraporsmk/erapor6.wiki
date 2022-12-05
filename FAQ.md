@@ -1,4 +1,6 @@
 # Permasalahan yang sering ditanyakan
+1. [Cara menggunakan database versi 5.x di versi 6.x](#cara-menggunakan-database-versi-5.x-di-versi-6.x)
+2. [git pull gagal (part 1)](#git-pull-gagal-part-1)
 
 ## Cara menggunakan database versi 5.x di versi 6.x
 * Matikan services eRaporSMKDB
@@ -14,3 +16,11 @@
 * Klik kanan file update-erapor.bat dan pilih Run as Administrator
 * Klik kanan file symlink.bat dan pilih Run as Administrator
 * Selesai
+
+## git pull gagal (part 1)
+Jika saat menjalankan perintah `git pull` tampil seperti gambar dibawah ini:
+![git pull part 1](http://app.erapor-smk.net/images/git-pull-part-1.jpeg)
+
+Silahkan ketik ulang `git config --global --add safe.directory C:/eRaporSMK/dataweb` [enter]
+
+Kemudian ketik lagi `git pull` [enter]
