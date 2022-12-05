@@ -1,10 +1,11 @@
 Solusi Permasalahan
 
 1. [Cara menggunakan database versi 5.x di versi 6.x](#cara-menggunakan-database-versi-5.x-di-versi-6.x)
-2. [git pull gagal (part 1)](#git-pull-gagal-part-1)
-3. [git pull gagal (part 2)](#git-pull-gagal-part-2)
-4. [git pull gagal (part 3)](#git-pull-gagal-part-3)
-5. [git pull gagal (part 4)](#git-pull-gagal-part-4)
+2. [composer update gagal (part 1)](#composer-update-gagal)
+3. [git pull gagal (part 1)](#git-pull-gagal-part-1)
+4. [git pull gagal (part 2)](#git-pull-gagal-part-2)
+5. [git pull gagal (part 3)](#git-pull-gagal-part-3)
+6. [git pull gagal (part 4)](#git-pull-gagal-part-4)
 
 ## Cara menggunakan database versi 5.x di versi 6.x
 * Matikan services eRaporSMKDB
@@ -20,6 +21,14 @@ Solusi Permasalahan
 * Klik kanan file update-erapor.bat dan pilih Run as Administrator
 * Klik kanan file symlink.bat dan pilih Run as Administrator
 * Selesai
+
+## composer update gagal
+Jika saat menjalankan perintah `composer update` tampil seperti gambar dibawah ini:
+![git pull part 1](http://app.erapor-smk.net/images/composer-update.png)
+
+Silahkan download aplikasi composer [disini](https://getcomposer.org/download/)
+
+Tutup CMD nya kemudian buka kembali dan ulangi dari awal
 
 ## git pull gagal (part 1)
 Jika saat menjalankan perintah `git pull` tampil seperti gambar dibawah ini:
