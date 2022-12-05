@@ -54,7 +54,7 @@ Silahkan ketik `git clean -df` [enter]
 
 Kemudian ketik lagi `git pull` [enter]
 
-## git pull gagal (part 5)
+## git pull gagal (part 4)
 Jika saat menjalankan perintah `git pull` tampil seperti gambar dibawah ini:
 ![git pull part 3](http://app.erapor-smk.net/images/git-pull-part-4.png)
 
